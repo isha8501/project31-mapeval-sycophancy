@@ -1,0 +1,7 @@
+torch
+transformers>=4.43
+accelerate
+numpy
+scikit-learn
+matplotlib
+openai   # only for --backend openai (Ollama / vLLM / any OpenAI-style server)
